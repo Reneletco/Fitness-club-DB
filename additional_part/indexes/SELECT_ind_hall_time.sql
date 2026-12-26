@@ -1,3 +1,4 @@
+SET enable_seqscan = OFF;
 EXPLAIN ANALYZE
 SELECT * FROM training
 WHERE hall_id = 34
