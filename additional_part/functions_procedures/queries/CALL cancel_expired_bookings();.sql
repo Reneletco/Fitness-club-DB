@@ -1,0 +1,1 @@
+CALL cancel_expired_bookings();
