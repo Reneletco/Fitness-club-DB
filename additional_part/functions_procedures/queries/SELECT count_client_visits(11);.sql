@@ -1,0 +1,1 @@
+SELECT count_client_visits(11);

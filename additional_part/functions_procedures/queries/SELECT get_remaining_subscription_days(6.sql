@@ -1,0 +1,1 @@
+SELECT get_remaining_subscription_days(6)
