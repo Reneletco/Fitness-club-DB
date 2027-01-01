@@ -1,0 +1,1 @@
+SELECT get_client_trainings(5);
